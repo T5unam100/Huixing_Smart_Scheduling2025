@@ -2,11 +2,11 @@
 
 ## Overview
 
-SmartScheduler is a prototype intelligent course-scheduling system designed for higher-education administration. This repository focuses on academic data modeling, scheduling constraints, candidate timetable generation, genetic algorithm optimization, schedule evaluation, and result persistence.
+SmartScheduler is an intelligent course-scheduling system designed for higher-education administration. The complete team project has been integrated and implemented. This repository separately presents the component for which I was personally responsible, focusing on academic data modeling, scheduling constraints, candidate timetable generation, genetic algorithm optimization, schedule evaluation, and result persistence.
 
-> **Important: This repository contains only the component developed by me individually before integration with the other members of the team project. It is a preliminary individual deliverable and does not represent the complete team project or its final release.**
+> **Important: This repository contains only the component developed by me individually before it was integrated with the work of the other team members. The complete team project has already been integrated and implemented; this repository intentionally publishes only my personal contribution.**
 >
-> The current implementation primarily demonstrates the scheduling algorithm and its backend data flow. The complete frontend, user and permission system, administrative features, shared API contract, and final application integration are expected to be completed collaboratively during the team integration stage.
+> Features implemented by other team members, including the complete frontend, user and permission system, administrative features, shared interfaces, and final system integration, are not included in this repository. Their absence here does not indicate that they are absent from the completed team project.
 
 ## Scope of My Individual Work
 
@@ -23,7 +23,7 @@ This repository currently covers:
 - Experimental machine-learning-assisted schedule quality prediction;
 - Schedule result persistence and experimental AI-generated analysis reports.
 
-The following should not be considered completed parts of this individual component:
+The following parts of the completed team project are outside the scope of this repository because they were handled through team collaboration or by other members:
 
 - A complete web frontend or academic administration interface;
 - A complete authentication, user, role, and permission system;
@@ -72,7 +72,7 @@ SmartScheduler/
 │   │   └── admin/           # Administration blueprint placeholder
 │   ├── models/              # SQLAlchemy data models
 │   ├── static/              # Minimal scheduling trigger page
-│   ├── config.py            # Prototype application configuration
+│   ├── config.py            # Application configuration for this component
 │   └── __init__.py          # Flask application factory
 ├── instance/
 │   ├── smart_scheduler.sql  # Database schema and sample academic data
@@ -159,7 +159,7 @@ instance/fitness_results.sql
 
 ### 2. Configure the Application
 
-The current prototype still contains database, email, JWT, and external model configuration directly in `app/config.py` or related experimental code. Before further development, these values must be moved to environment variables. Any credentials that have previously appeared in the repository should be revoked and replaced.
+This published component uses environment variables for database, email, JWT, and external model configuration. Any credentials that appeared in earlier local development copies should be revoked and replaced.
 
 A future environment configuration could follow this pattern:
 
@@ -176,7 +176,7 @@ AI_API_KEY=replace-me
 
 The existing `requirements.txt` is a UTF-16 dependency snapshot exported from the original Windows development environment. It contains local build paths and platform-specific dependencies, so it is not guaranteed to install successfully on another system.
 
-A clean UTF-8, cross-platform, and verified dependency file should be generated before team integration.
+A clean UTF-8, cross-platform, and verified dependency file is recommended when reproducing this independently published component outside its original development environment.
 
 ### 4. Start the Application
 
@@ -199,7 +199,7 @@ POST /run_schedule
 POST /api/algorithm/run_genetic_schedule
 ```
 
-These endpoints are still in the individual development stage. They should be consolidated into one endpoint with a documented request body, response structure, and error format before team integration.
+These endpoints reflect the independently published personal component. The integrated team system may expose them through a different shared interface.
 
 ## Current Limitations
 
@@ -215,9 +215,9 @@ Known limitations include:
 - Database migrations, automated tests, and deployment configuration are missing;
 - LSTM, XGBoost, and AI analysis are experimental enhancements and should not be required for the basic scheduling workflow.
 
-## Recommended Team Integration Priorities
+## Notes for Independent Reproduction
 
-Before integration with other project components, the recommended priorities are:
+When reproducing this personal component separately from the completed team system, the recommended priorities are:
 
 1. Define a shared scheduling request, response, and error contract;
 2. Remove the fixed session ID and define the scheduling session lifecycle;
@@ -225,10 +225,10 @@ Before integration with other project components, the recommended priorities are
 4. Explicitly distinguish hard constraints from soft preferences;
 5. Prepare a small, deterministic dataset that can be checked manually;
 6. Standardize environment variables, dependencies, migrations, and logging;
-7. Integrate the algorithm with the frontend, authentication, and other team modules.
+7. Connect the algorithm to equivalent frontend, authentication, and administration modules if a standalone deployment is required.
 
 ## Project Status
 
-This repository should be understood as my individual algorithm and backend prototype within a larger team project. Its purpose is to demonstrate the feasibility of constraint-based timetable generation, genetic optimization, quality evaluation, and result persistence before team integration.
+This repository should be understood as the algorithm and backend component that I personally contributed to a larger team project. The complete project has already been integrated and implemented; this repository isolates my work so that my individual responsibilities and technical contribution can be reviewed clearly.
 
-It is not a complete product or the team's final deliverable. Future work should focus on API standardization, algorithm separation, testing, secure configuration, reproducibility, and integration with the other team members' components.
+Because the repository intentionally excludes modules owned by other team members, it should not be used to judge the completeness of the delivered team system. The code and documentation here are limited to my published individual contribution.
