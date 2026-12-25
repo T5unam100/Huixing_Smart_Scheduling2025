@@ -10,3 +10,5 @@ logs/
 .mypy_cache/
 .venv/
 venv/
+.runtime/
+*.pid

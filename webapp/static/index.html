@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>汇星智排</title><link rel="stylesheet" href="/static/style.css"><link rel="stylesheet" href="/static/refinements.css"></head>
+<body>
+<aside class="sidebar">
+<a class="brand" href="/">汇星智排</a>
+<div class="workspace">工作台</div><nav id="nav" aria-label="工作台导航"></nav>
+<details class="history-drawer"><summary>运行历史</summary><div id="history"></div></details>
+<div class="sidebar-bottom"><span class="dot"></span><span id="db-status" role="status">正在连接</span></div>
+</aside>
+<main>
+<header><div class="breadcrumb">排课工作台</div><div id="save-status" aria-live="polite">未保存</div></header>
+<section class="hero"><h1 id="page-title">会话设置</h1><div class="actions"><button id="save">保存</button><button id="run" class="primary">开始排课</button></div></section>
+<section class="toolbar"><label class="session-picker">会话<select id="plan-picker"><option value="">新会话</option></select></label><button id="import-button">导入文件</button><details class="more-menu"><summary>更多</summary><div class="menu-items"><button id="copy">复制会话</button><button id="export-plan">导出配置</button><button id="sample">载入样例</button></div></details><input type="file" id="import" accept=".json" hidden></section>
+<div id="notice" role="status" hidden></div>
+<section id="stats" class="stats" aria-label="会话概况"></section>
+<section class="layout"><div id="content"></div></section>
+</main><script src="/static/app.js"></script>
+</body></html>

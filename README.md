@@ -1,5 +1,17 @@
 # SmartScheduler — Individual Project Component
 
+## New: Local Scheduling Website
+
+A Python/Flask + MySQL website now adapts this personal scheduling component. It includes editable teaching tasks and rooms, the existing soft/hard constraint structures, plan versioning, run history, weekly timetable views, locked assignments, and JSON import/export.
+
+```bash
+.venv/bin/python scripts/dev.py
+```
+
+Open <http://127.0.0.1:5050>. See [Website setup, constraints, API and tests](docs/WEB.md) for installation and the exact supported rule semantics. A verified [small input](example/input/web_sample.json) produces this [actual output](output/web_sample_result.json): 6 tasks, 16 weekly events, and 32 periods, all scheduled and audited.
+
+The original code and interfaces under `app/` are retained as the original scheduling component. The website uses the new `scheduling_module/` constraint adapter to implement configurable rules that were not fully connected in the original code. Its results identify this separate engine explicitly. The legacy implementation notes below describe the original personal component; the new frontend and adapter are documented separately.
+
 ## Overview
 
 SmartScheduler is an intelligent course-scheduling system designed for higher-education administration. The complete team project has been integrated and implemented. This repository separately presents the component for which I was personally responsible, focusing on academic data modeling, scheduling constraints, candidate timetable generation, genetic algorithm optimization, schedule evaluation, and result persistence.

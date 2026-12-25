@@ -1,0 +1,313 @@
+{
+  "name": "网站完整流程验证样例",
+  "week_range": [
+    1,
+    2
+  ],
+  "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "basic_settings": {
+    "min_unit": "class",
+    "enforce_capacity": true,
+    "centralize_class_classrooms": true,
+    "centralize_teacher_classrooms": true,
+    "consecutive_settings": {
+      "2": {
+        "enabled": true,
+        "start_periods": [
+          1,
+          3,
+          5,
+          7
+        ]
+      }
+    },
+    "consecutive_arrangement": false,
+    "remainder_handling": "split",
+    "use_fixed_classroom": false,
+    "clear_existing_schedule": true
+  },
+  "class_schedule": {
+    "total_periods": 8,
+    "morning_periods": 4,
+    "afternoon_periods": 4,
+    "evening_periods": 0,
+    "morning_start_times": "08:00",
+    "afternoon_start_times": "14:00",
+    "evening_start_times": "19:00",
+    "class_duration": 45,
+    "break_duration": 10
+  },
+  "forbidden_settings": [
+    {
+      "entity_type": "teacher",
+      "entity_id": "T1",
+      "weeks": [],
+      "days": [
+        3
+      ],
+      "periods": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "reason": "教师教研活动"
+    }
+  ],
+  "priority_settings": {
+    "class_department_priority": "",
+    "course_department_priority": "",
+    "major_type_priority": "",
+    "hour_type_priority": "",
+    "course_nature_priority": "",
+    "classroom_utilization_weight": 3,
+    "course_distribution_weight": 3
+  },
+  "time_constraints": {
+    "teacher_max_daily_periods": 6,
+    "teacher_max_weekly_periods": 24,
+    "morning_max_periods": 4,
+    "afternoon_max_periods": 4,
+    "evening_max_periods": 0,
+    "sport_class_only_afternoon": true,
+    "allow_class_after_sport": true,
+    "lab_class_only_evening": false,
+    "is_hard_constraint": true,
+    "priority": 5
+  },
+  "special_rules": [
+    {
+      "rule_type": "prefer_time",
+      "entity_type": "course",
+      "entity_id": "MATH",
+      "entity_name": "",
+      "time_constraint": {
+        "periods": [
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "location_constraint": "",
+      "priority": 8,
+      "is_hard_constraint": false,
+      "description": "数学尽量上午"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "MATH-A",
+      "course_code": "MATH",
+      "course_name": "高等数学",
+      "teacher_id": "T1",
+      "teacher_name": "林老师",
+      "class_ids": [
+        "软件一班"
+      ],
+      "student_ids": [],
+      "roles": [],
+      "class_size": 36,
+      "campus": "主校区",
+      "week_hours": "1-2:4",
+      "open_hours": null,
+      "consecutive_periods": null,
+      "assigned_room_type": "",
+      "assigned_room": "",
+      "assigned_building": "",
+      "assigned_time": null,
+      "fixed_classroom": "",
+      "priority": 5,
+      "class_department": "",
+      "teaching_department": "",
+      "major": "",
+      "hour_type": "理论",
+      "course_nature": "必修课",
+      "category": "normal"
+    },
+    {
+      "id": "PY-A",
+      "course_code": "PY",
+      "course_name": "Python 程序设计",
+      "teacher_id": "T2",
+      "teacher_name": "陈老师",
+      "class_ids": [
+        "软件一班"
+      ],
+      "student_ids": [],
+      "roles": [],
+      "class_size": 36,
+      "campus": "主校区",
+      "week_hours": "1-2:2",
+      "open_hours": null,
+      "consecutive_periods": null,
+      "assigned_room_type": "",
+      "assigned_room": "",
+      "assigned_building": "",
+      "assigned_time": null,
+      "fixed_classroom": "",
+      "priority": 5,
+      "class_department": "",
+      "teaching_department": "",
+      "major": "",
+      "hour_type": "理论",
+      "course_nature": "必修课",
+      "category": "normal"
+    },
+    {
+      "id": "LAB-A",
+      "course_code": "LAB",
+      "course_name": "程序设计实验",
+      "teacher_id": "T2",
+      "teacher_name": "陈老师",
+      "class_ids": [
+        "软件一班"
+      ],
+      "student_ids": [],
+      "roles": [],
+      "class_size": 36,
+      "campus": "主校区",
+      "week_hours": "1-2:2",
+      "open_hours": null,
+      "consecutive_periods": null,
+      "assigned_room_type": "机房",
+      "assigned_room": "",
+      "assigned_building": "",
+      "assigned_time": null,
+      "fixed_classroom": "",
+      "priority": 5,
+      "class_department": "",
+      "teaching_department": "",
+      "major": "",
+      "hour_type": "理论",
+      "course_nature": "必修课",
+      "category": "lab"
+    },
+    {
+      "id": "MATH-B",
+      "course_code": "MATH",
+      "course_name": "高等数学",
+      "teacher_id": "T1",
+      "teacher_name": "林老师",
+      "class_ids": [
+        "软件二班"
+      ],
+      "student_ids": [],
+      "roles": [],
+      "class_size": 40,
+      "campus": "主校区",
+      "week_hours": "1-2:4",
+      "open_hours": null,
+      "consecutive_periods": null,
+      "assigned_room_type": "",
+      "assigned_room": "",
+      "assigned_building": "",
+      "assigned_time": null,
+      "fixed_classroom": "",
+      "priority": 5,
+      "class_department": "",
+      "teaching_department": "",
+      "major": "",
+      "hour_type": "理论",
+      "course_nature": "必修课",
+      "category": "normal"
+    },
+    {
+      "id": "ENG-B",
+      "course_code": "ENG",
+      "course_name": "大学英语",
+      "teacher_id": "T3",
+      "teacher_name": "周老师",
+      "class_ids": [
+        "软件二班"
+      ],
+      "student_ids": [],
+      "roles": [],
+      "class_size": 40,
+      "campus": "主校区",
+      "week_hours": "1-2:2",
+      "open_hours": null,
+      "consecutive_periods": null,
+      "assigned_room_type": "",
+      "assigned_room": "",
+      "assigned_building": "",
+      "assigned_time": null,
+      "fixed_classroom": "",
+      "priority": 5,
+      "class_department": "",
+      "teaching_department": "",
+      "major": "",
+      "hour_type": "理论",
+      "course_nature": "必修课",
+      "category": "normal"
+    },
+    {
+      "id": "PE-AB",
+      "course_code": "PE",
+      "course_name": "体育与健康",
+      "teacher_id": "T4",
+      "teacher_name": "杨老师",
+      "class_ids": [
+        "软件一班",
+        "软件二班"
+      ],
+      "student_ids": [],
+      "roles": [],
+      "class_size": 60,
+      "campus": "主校区",
+      "week_hours": "1-2:2",
+      "open_hours": null,
+      "consecutive_periods": null,
+      "assigned_room_type": "",
+      "assigned_room": "",
+      "assigned_building": "",
+      "assigned_time": null,
+      "fixed_classroom": "",
+      "priority": 5,
+      "class_department": "",
+      "teaching_department": "",
+      "major": "",
+      "hour_type": "理论",
+      "course_nature": "必修课",
+      "category": "sport"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "R101",
+      "name": "明理楼 101",
+      "campus": "主校区",
+      "building": "教学楼",
+      "room_type": "普通教室",
+      "capacity": 48,
+      "enabled": true
+    },
+    {
+      "id": "R102",
+      "name": "明理楼 102",
+      "campus": "主校区",
+      "building": "教学楼",
+      "room_type": "普通教室",
+      "capacity": 64,
+      "enabled": true
+    },
+    {
+      "id": "LAB1",
+      "name": "计算机实验室",
+      "campus": "主校区",
+      "building": "实验楼",
+      "room_type": "机房",
+      "capacity": 40,
+      "enabled": true
+    }
+  ],
+  "existing_schedule": [],
+  "require_all": true,
+  "time_limit_seconds": 10
+}

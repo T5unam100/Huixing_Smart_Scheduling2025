@@ -1,0 +1,21 @@
+/* Compact controls for the teaching-period configuration grid. */
+.consecutive-grid{overflow-x:auto;border:1px solid var(--line);border-radius:6px}
+.consecutive-row{display:flex;align-items:center;gap:12px;padding:12px;min-width:520px;border-bottom:1px solid var(--line)}
+.consecutive-row:last-child{border-bottom:0}
+.consecutive-row>label{min-width:65px;font-size:12px}
+.period-option{display:flex;gap:4px;align-items:center;font-size:11px}
+.clock{display:block;margin-top:6px;font-size:10px}
+.busy .toolbar,.busy #content,.busy #nav,.busy #sample,.busy #history{pointer-events:none;opacity:.65}
+.guide h3{font-size:18px;margin-top:0}
+.lesson[draggable=true]{cursor:grab}
+.lesson[draggable=true]:focus-visible{outline:2px solid var(--green)}
+.adjust-editor{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}
+.drop-zone{display:block;width:100%;min-height:120px;margin:18px 0;border:2px dashed var(--green);background:transparent;white-space:normal}
+.drop-zone.drag-over{background:#eee}
+.disclosure{font-size:12px;color:var(--muted);margin:8px 0 14px}
+.disclosure>summary{font-size:11px;padding:4px 0}
+.disclosure>.panel{margin:12px 0;padding:12px;border:0}
+#content pre{max-height:400px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+.brand small{letter-spacing:1px}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

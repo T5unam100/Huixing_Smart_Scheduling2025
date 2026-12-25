@@ -1,0 +1,368 @@
+{
+  "engine": "constraint_adapter_cp_sat",
+  "status": "complete",
+  "summary": {
+    "tasks": 6,
+    "required_events": 16,
+    "required_periods": 32,
+    "scheduled_events": 16,
+    "scheduled_periods": 32
+  },
+  "schedule": [
+    {
+      "day": 1,
+      "week": 1,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "PY-A",
+      "building": "实验楼",
+      "event_id": "PY-A:1:1",
+      "class_ids": [
+        "软件一班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 2,
+      "teacher_id": "T2",
+      "course_code": "PY",
+      "course_name": "Python 程序设计",
+      "student_ids": [],
+      "period_start": 1,
+      "teacher_name": "陈老师"
+    },
+    {
+      "day": 1,
+      "week": 1,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "MATH-B",
+      "building": "实验楼",
+      "event_id": "MATH-B:1:2",
+      "class_ids": [
+        "软件二班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 4,
+      "teacher_id": "T1",
+      "course_code": "MATH",
+      "course_name": "高等数学",
+      "student_ids": [],
+      "period_start": 3,
+      "teacher_name": "林老师"
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "LAB-A",
+      "building": "实验楼",
+      "event_id": "LAB-A:1:1",
+      "class_ids": [
+        "软件一班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 6,
+      "teacher_id": "T2",
+      "course_code": "LAB",
+      "course_name": "程序设计实验",
+      "student_ids": [],
+      "period_start": 5,
+      "teacher_name": "陈老师"
+    },
+    {
+      "day": 2,
+      "week": 1,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "ENG-B",
+      "building": "实验楼",
+      "event_id": "ENG-B:1:1",
+      "class_ids": [
+        "软件二班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 8,
+      "teacher_id": "T3",
+      "course_code": "ENG",
+      "course_name": "大学英语",
+      "student_ids": [],
+      "period_start": 7,
+      "teacher_name": "周老师"
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "MATH-B",
+      "building": "实验楼",
+      "event_id": "MATH-B:1:1",
+      "class_ids": [
+        "软件二班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 2,
+      "teacher_id": "T1",
+      "course_code": "MATH",
+      "course_name": "高等数学",
+      "student_ids": [],
+      "period_start": 1,
+      "teacher_name": "林老师"
+    },
+    {
+      "day": 3,
+      "week": 1,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "MATH-A",
+      "building": "实验楼",
+      "event_id": "MATH-A:1:1",
+      "class_ids": [
+        "软件一班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 4,
+      "teacher_id": "T1",
+      "course_code": "MATH",
+      "course_name": "高等数学",
+      "student_ids": [],
+      "period_start": 3,
+      "teacher_name": "林老师"
+    },
+    {
+      "day": 4,
+      "week": 1,
+      "campus": "主校区",
+      "room_id": "R102",
+      "task_id": "PE-AB",
+      "building": "教学楼",
+      "event_id": "PE-AB:1:1",
+      "class_ids": [
+        "软件一班",
+        "软件二班"
+      ],
+      "room_name": "明理楼 102",
+      "period_end": 6,
+      "teacher_id": "T4",
+      "course_code": "PE",
+      "course_name": "体育与健康",
+      "student_ids": [],
+      "period_start": 5,
+      "teacher_name": "杨老师"
+    },
+    {
+      "day": 5,
+      "week": 1,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "MATH-A",
+      "building": "实验楼",
+      "event_id": "MATH-A:1:2",
+      "class_ids": [
+        "软件一班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 4,
+      "teacher_id": "T1",
+      "course_code": "MATH",
+      "course_name": "高等数学",
+      "student_ids": [],
+      "period_start": 3,
+      "teacher_name": "林老师"
+    },
+    {
+      "day": 1,
+      "week": 2,
+      "campus": "主校区",
+      "room_id": "R102",
+      "task_id": "PE-AB",
+      "building": "教学楼",
+      "event_id": "PE-AB:2:1",
+      "class_ids": [
+        "软件一班",
+        "软件二班"
+      ],
+      "room_name": "明理楼 102",
+      "period_end": 8,
+      "teacher_id": "T4",
+      "course_code": "PE",
+      "course_name": "体育与健康",
+      "student_ids": [],
+      "period_start": 7,
+      "teacher_name": "杨老师"
+    },
+    {
+      "day": 2,
+      "week": 2,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "PY-A",
+      "building": "实验楼",
+      "event_id": "PY-A:2:1",
+      "class_ids": [
+        "软件一班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 6,
+      "teacher_id": "T2",
+      "course_code": "PY",
+      "course_name": "Python 程序设计",
+      "student_ids": [],
+      "period_start": 5,
+      "teacher_name": "陈老师"
+    },
+    {
+      "day": 3,
+      "week": 2,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "MATH-A",
+      "building": "实验楼",
+      "event_id": "MATH-A:2:2",
+      "class_ids": [
+        "软件一班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 4,
+      "teacher_id": "T1",
+      "course_code": "MATH",
+      "course_name": "高等数学",
+      "student_ids": [],
+      "period_start": 3,
+      "teacher_name": "林老师"
+    },
+    {
+      "day": 3,
+      "week": 2,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "ENG-B",
+      "building": "实验楼",
+      "event_id": "ENG-B:2:1",
+      "class_ids": [
+        "软件二班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 8,
+      "teacher_id": "T3",
+      "course_code": "ENG",
+      "course_name": "大学英语",
+      "student_ids": [],
+      "period_start": 7,
+      "teacher_name": "周老师"
+    },
+    {
+      "day": 4,
+      "week": 2,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "MATH-B",
+      "building": "实验楼",
+      "event_id": "MATH-B:2:1",
+      "class_ids": [
+        "软件二班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 4,
+      "teacher_id": "T1",
+      "course_code": "MATH",
+      "course_name": "高等数学",
+      "student_ids": [],
+      "period_start": 3,
+      "teacher_name": "林老师"
+    },
+    {
+      "day": 4,
+      "week": 2,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "LAB-A",
+      "building": "实验楼",
+      "event_id": "LAB-A:2:1",
+      "class_ids": [
+        "软件一班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 8,
+      "teacher_id": "T2",
+      "course_code": "LAB",
+      "course_name": "程序设计实验",
+      "student_ids": [],
+      "period_start": 7,
+      "teacher_name": "陈老师"
+    },
+    {
+      "day": 5,
+      "week": 2,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "MATH-A",
+      "building": "实验楼",
+      "event_id": "MATH-A:2:1",
+      "class_ids": [
+        "软件一班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 2,
+      "teacher_id": "T1",
+      "course_code": "MATH",
+      "course_name": "高等数学",
+      "student_ids": [],
+      "period_start": 1,
+      "teacher_name": "林老师"
+    },
+    {
+      "day": 5,
+      "week": 2,
+      "campus": "主校区",
+      "room_id": "LAB1",
+      "task_id": "MATH-B",
+      "building": "实验楼",
+      "event_id": "MATH-B:2:2",
+      "class_ids": [
+        "软件二班"
+      ],
+      "room_name": "计算机实验室",
+      "period_end": 4,
+      "teacher_id": "T1",
+      "course_code": "MATH",
+      "course_name": "高等数学",
+      "student_ids": [],
+      "period_start": 3,
+      "teacher_name": "林老师"
+    }
+  ],
+  "unassigned": [],
+  "validation": {
+    "scope": "时间冲突、课时完整性、单课次与聚合硬约束、已有课表锁定",
+    "valid": true,
+    "violations": [],
+    "checked_events": 16
+  },
+  "diagnostics": {},
+  "solver_status": "OPTIMAL",
+  "soft_penalties": [
+    {
+      "rule": "容量匹配偏好",
+      "weighted_penalty": 30
+    },
+    {
+      "rule": "规则 1: 数学尽量上午",
+      "weighted_penalty": 0
+    },
+    {
+      "rule": "班级教室集中",
+      "weighted_penalty": 12
+    },
+    {
+      "rule": "教师教室集中",
+      "weighted_penalty": 12
+    },
+    {
+      "rule": "课程分布均匀度",
+      "weighted_penalty": 12
+    }
+  ],
+  "completion_search_status": "OPTIMAL",
+  "preference_search_status": "OPTIMAL"
+}
